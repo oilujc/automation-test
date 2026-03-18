@@ -44,7 +44,7 @@ playwright install chromium
 ## Variables de Entorno
 
 ```env
-GOOGLE_API_KEY=tu_api_key_de_google
+AGENT_API_KEY=tu_api_key_de_google
 HEADLESS=false
 STEALTH=true
 ```
